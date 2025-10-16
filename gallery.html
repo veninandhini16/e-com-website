@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"/>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 🌿 Navbar -->
+  <nav class="navbar">
+    <div class="nav-logo">
+      <img src="https://themewagon.github.io/freshshop/images/logo.png" alt="Fresh Shop Logo" />
+    </div>
+
+    <div class="hamburger" id="hamburger">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">HOME</a>
+      <a href="about.html">ABOUT US</a>
+      <div class="dropdown">
+        <a href="shop.html">SHOP ▼</a>
+        <div class="dropdown-content">
+          <a href="#">Shop Details</a>
+          <a href="#">Cart</a>
+          <a href="#">My Account</a>
+          <a href="#">Wishlist</a>
+        </div>
+      </div>
+      <a href="gallery.html" class="active">GALLERY</a>
+      <a href="contact.html">CONTACT US</a>
+      <a href="#" class="cart">MY CART <sup>3</sup></a>
+    </div>
+  </nav>
+
+  <!-- 🌸 Hero Section -->
+  <section class="hero">
+    <img
+      src="images/pexels-pixabay-46174.jpg"
+      alt="Fruits and Vegetables"
+      class="hero-bg"
+    />
+    <div class="hero-content">
+      <h1>SERVICES</h1>
+      <button> HOME / SERVICE</button>
+    </div>
+  </section>
+<BR><BR></BR></BR>
+<center>
+  <div>
+  <h3>Our Gallery</h3> <br>
+  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p> <br>
+  <button class="filter-btn active" data-filter="all">ALL</button>
+  <button class="filter-btn" data-filter="bulbs">Bulbs</button>
+  <button class="filter-btn" data-filter="fruits">Fruits</button>
+  <button class="filter-btn" data-filter="podded">Podded Vegetables</button>
+  <button class="filter-btn" data-filter="root">Root and Tuberous</button>
+</div>
+</center>
+<div class="gallery">
+  <!-- 12 items example -->
+  <div class="gallery-item" data-category="bulbs">
+    <img src="https://themewagon.github.io/freshshop/images/gallery-img-01.jpg" alt="">
+    <div class="sale-badge">SALE</div>
+    <div class="add-cart">Add to Cart</div>
+    <div class="side-icons">
+      <a class="eye"><i class="fa-solid fa-eye"></i></a>
+      <a class="heart"><i class="fa-regular fa-heart"></i></a>
+      <a class="refresh"><i class="fa-solid fa-rotate"></i></a>
+    </div>
+  </div>
+  <div class="gallery-item" data-category="fruits">
+    <img src="https://themewagon.github.io/freshshop/images/gallery-img-02.jpg" alt="">
+    <div class="sale-badge">SALE</div>
+    <div class="add-cart">Add to Cart</div>
+    <div class="side-icons">
+      <a class="eye"><i class="fa-solid fa-eye"></i></a>
+      <a class="heart"><i class="fa-regular fa-heart"></i></a>
+      <a class="refresh"><i class="fa-solid fa-rotate"></i></a>
+    </div>
+  </div>
+  <div class="gallery-item" data-category="podded">
+    <img src="https://themewagon.github.io/freshshop/images/gallery-img-03.jpg" alt="">
+    <div class="sale-badge">SALE</div>
+    <div class="add-cart">Add to Cart</div>
+    <div class="side-icons">
+      <a class="eye"><i class="fa-solid fa-eye"></i></a>
+      <a class="heart"><i class="fa-regular fa-heart"></i></a>
+      <a class="refresh"><i class="fa-solid fa-rotate"></i></a>
+    </div>
+  </div>
+  <div class="gallery-item" data-category="root">
+    <img src="https://themewagon.github.io/freshshop/images/gallery-img-04.jpg" alt="">
+    <div class="sale-badge">SALE</div>
+    <div class="add-cart">Add to Cart</div>
+    <div class="side-icons">
+      <a class="eye"><i class="fa-solid fa-eye"></i></a>
+      <a class="heart"><i class="fa-regular fa-heart"></i></a>
+      <a class="refresh"><i class="fa-solid fa-rotate"></i></a>
+    </div>
+  </div>
+  <div class="gallery-item" data-category="bulbs">
+    <img src="https://themewagon.github.io/freshshop/images/gallery-img-05.jpg" alt="">
+    <div class="sale-badge">SALE</div>
+    <div class="add-cart">Add to Cart</div>
+    <div class="side-icons">
+      <a class="eye"><i class="fa-solid fa-eye"></i></a>
+      <a class="heart"><i class="fa-regular fa-heart"></i></a>
+      <a class="refresh"><i class="fa-solid fa-rotate"></i></a>
+    </div>
+  </div>
+  <div class="gallery-item" data-category="fruits">
+    <img src="https://themewagon.github.io/freshshop/images/gallery-img-06.jpg" alt="">
+    <div class="sale-badge">SALE</div>
+    <div class="add-cart">Add to Cart</div>
+    <div class="side-icons">
+      <a class="eye"><i class="fa-solid fa-eye"></i></a>
+      <a class="heart"><i class="fa-regular fa-heart"></i></a>
+      <a class="refresh"><i class="fa-solid fa-rotate"></i></a>
+    </div>
+  </div>
+  <div class="gallery-item" data-category="podded">
+    <img src="https://themewagon.github.io/freshshop/images/gallery-img-07.jpg" alt="">
+    <div class="sale-badge">SALE</div>
+    <div class="add-cart">Add to Cart</div>
+    <div class="side-icons">
+      <a class="eye"><i class="fa-solid fa-eye"></i></a>
+      <a class="heart"><i class="fa-regular fa-heart"></i></a>
+      <a class="refresh"><i class="fa-solid fa-rotate"></i></a>
+    </div>
+  </div>
+  <div class="gallery-item" data-category="root">
+    <img src="https://themewagon.github.io/freshshop/images/gallery-img-08.jpg" alt="">
+    <div class="sale-badge">SALE</div>
+    <div class="add-cart">Add to Cart</div>
+    <div class="side-icons">
+      <a class="eye"><i class="fa-solid fa-eye"></i></a>
+      <a class="heart"><i class="fa-regular fa-heart"></i></a>
+      <a class="refresh"><i class="fa-solid fa-rotate"></i></a>
+    </div>
+  </div>
+  <div class="gallery-item" data-category="bulbs">
+    <img src="https://themewagon.github.io/freshshop/images/gallery-img-09.jpg" alt="">
+    <div class="sale-badge">SALE</div>
+    <div class="add-cart">Add to Cart</div>
+    <div class="side-icons">
+      <a class="eye"><i class="fa-solid fa-eye"></i></a>
+      <a class="heart"><i class="fa-regular fa-heart"></i></a>
+      <a class="refresh"><i class="fa-solid fa-rotate"></i></a>
+    </div>
+  </div>
+  <div class="gallery-item" data-category="fruits">
+    <img src="https://themewagon.github.io/freshshop/images/gallery-img-10.jpg" alt="">
+    <div class="sale-badge">SALE</div>
+    <div class="add-cart">Add to Cart</div>
+    <div class="side-icons">
+      <a class="eye"><i class="fa-solid fa-eye"></i></a>
+      <a class="heart"><i class="fa-regular fa-heart"></i></a>
+      <a class="refresh"><i class="fa-solid fa-rotate"></i></a>
+    </div>
+  </div>
+  <div class="gallery-item" data-category="podded">
+    <img src="https://themewagon.github.io/freshshop/images/gallery-img-11.jpg" alt="">
+    <div class="sale-badge">SALE</div>
+    <div class="add-cart">Add to Cart</div>
+    <div class="side-icons">
+      <a class="eye"><i class="fa-solid fa-eye"></i></a>
+      <a class="heart"><i class="fa-regular fa-heart"></i></a>
+      <a class="refresh"><i class="fa-solid fa-rotate"></i></a>
+    </div>
+  </div>
+  <div class="gallery-item" data-category="root">
+    <img src="https://themewagon.github.io/freshshop/images/gallery-img-12.jpg" alt="">
+    <div class="sale-badge">SALE</div>
+    <div class="add-cart">Add to Cart</div>
+    <div class="side-icons">
+      <a class="eye"><i class="fa-solid fa-eye"></i></a>
+      <a class="heart"><i class="fa-regular fa-heart"></i></a>
+      <a class="refresh"><i class="fa-solid fa-rotate"></i></a>
+    </div>
+  </div>
+</div>
+
+<!-- Modal Lightbox -->
+<div id="modal">
+  <span id="closeModal">&times;</span>
+  <img src="" alt="Preview">
+</div>
+
+
+<!-- sixth section -->
+
+<div class="sixth section">
+  <button class="nav-btn prev">&#10094;</button>
+
+  <!-- fresh gallery section -->
+<div class="fresh-gallery">
+  <button class="scroll-btn left-btn">&#10094;</button>
+
+  <div class="gallery-track">
+    <img src="https://themewagon.github.io/freshshop/images/instagram-img-04.jpg" alt="">
+    <img src="https://themewagon.github.io/freshshop/images/instagram-img-05.jpg" alt="">
+    <img src="https://themewagon.github.io/freshshop/images/instagram-img-07.jpg" alt="">
+    <img src="https://themewagon.github.io/freshshop/images/instagram-img-08.jpg" alt="">
+    <img src="https://themewagon.github.io/freshshop/images/instagram-img-09.jpg" alt="">
+    <img src="https://themewagon.github.io/freshshop/images/instagram-img-01.jpg" alt="">
+    <img src="https://themewagon.github.io/freshshop/images/instagram-img-02.jpg" alt="">
+    <img src="https://themewagon.github.io/freshshop/images/instagram-img-03.jpg" alt="">
+    <img src="https://themewagon.github.io/freshshop/images/instagram-img-06.jpg" alt="">
+  </div>
+
+  <button class="scroll-btn right-btn">&#10095;</button>
+</div>
+
+<!-- sixth section -->
+     
+<!-- footer -->
+
+<footer class="footer-container">
+
+  <!-- ===== FIRST ROW ===== -->
+  <div class="footer-row first-row">
+    <div class="footer-box">
+      <h4 style="margin-left: -210px;">Business Time</h4>
+      <hr>
+      <p>
+        Monday - Friday: 08.00am to 05.00pm <br>
+        Saturday: 10.00am to 08.00pm <br>
+        Sunday: Closed
+      </p>
+    </div>
+
+    <div class="footer-box">
+      <h4 style="margin-left: -246px;">Newsletter</h4>
+      <hr>
+      <label>Email Address</label><br>
+      <input type="email" placeholder="Enter your email">
+      <button>Submit</button>
+    </div>
+
+    <div class="footer-box">
+      <h4 style="margin-left: -230px;">Social Media</h4>
+      <hr>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- ===== SECOND ROW ===== -->
+  <div class="footer-row second-row">
+    <div class="footer-box">
+      <h4 style="margin-left: -185px;">About Freshshop</h4>
+      <hr>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do <br>
+        eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut <br>
+        enim ad minim veniam, quis nostrud exercitation ullamco laboris <br>
+        nisi ut aliquip ex ea commodo consequat.
+      </p>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do <br>
+        eiusmod tempor incididunt ut labore et dolore magna aliqua.
+      </p>
+    </div>
+
+    <div class="footer-box">
+      <h4 style="margin-left: -240px;">Information</h4>
+      <hr>
+      <p>
+        About Us <br>
+        Customer Service <br>
+        Our Sitemap <br>
+        Terms & Conditions <br>
+        Privacy Policy <br>
+        Delivery Information <br>
+      </p>
+    </div>
+
+    <div class="footer-box">
+      <h4 style="margin-left: -245px;">Contact Us</h4>
+      <hr>
+      <p>
+        Address: Michael I. Days 3756 <br>
+        Preston Street Wichita, <br>
+        KS 67213
+      </p>
+      <p>Phone: +1-888 705 770</p>
+      <p>Email: contactinfo@gmail.com</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Freshshop. All Rights Reserved.</p>
+  </div>
+</footer>
+<script src="scripts.js"></script>
+</body>
+</html>
